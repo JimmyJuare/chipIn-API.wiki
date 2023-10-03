@@ -27,7 +27,7 @@ While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 ### [1. Projects]
-[Create FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#create-fauxtweets)
+## [Create Project]
 As a logged in user, I want to be able to post new Project.
 When I'm on the /new-project page:
 I can write and submit a new project.
@@ -57,7 +57,7 @@ When I'm on the /project/:id, or /users/:id/projects pages:
 I can click "Delete" to permanently delete a Project I have posted.
 So that when I dont want my project anymore, I can easily remove it.
 ### [2. Posts]
-[Create Posts]
+## [Create Posts]
 As a logged in user, I want to be able to create a new Post.
 When I'm on the /Posts page:
 I should be able to click on the "create post" button.
@@ -68,12 +68,12 @@ As a logged in or logged out user, I want to be able to view a selection of the 
 When I'm on the /posts page:
 I can view the most recently posted posts.
 So that I can read and interact with the posts and potentially request to join a project.
-[Updating Post](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#updating-comments)
+[Updating Post]
 As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post.
 When I'm on the /posts/:id, or /users/:id/posts pages:
 I can click "Edit" to make permanent changes to post that I have posted.
 So that I can fix any errors I make in my posts.
-[Deleting Posts](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#deleting-comments)
+[Deleting Posts]
 As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the Post.
 When I'm on the /posts/:id, or /users/:id/posts pages:
 I can click "Delete" to permanently delete a Post I have posted.
