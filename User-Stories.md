@@ -63,17 +63,17 @@ When I'm on the /Posts page:
 I should be able to click on the "create post" button.
 I can write and submit a new post to advertise my project.
 So that I can share my posts with the world about my project.
-[Viewing Posts]
+### [Viewing Posts]
 As a logged in or logged out user, I want to be able to view a selection of the most recent post.
 When I'm on the /posts page:
 I can view the most recently posted posts.
 So that I can read and interact with the posts and potentially request to join a project.
-[Updating Post]
+### [Updating Post]
 As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post.
 When I'm on the /posts/:id, or /users/:id/posts pages:
 I can click "Edit" to make permanent changes to post that I have posted.
 So that I can fix any errors I make in my posts.
-[Deleting Posts]
+### [Deleting Posts]
 As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the Post.
 When I'm on the /posts/:id, or /users/:id/posts pages:
 I can click "Delete" to permanently delete a Post I have posted.
