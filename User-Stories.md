@@ -40,7 +40,7 @@ As a logged out user, I dont want to be able to create a Project because I am a 
 When I'm on the /projects page:
 I can view a list of my posted Projects.
 So that I can read and interact with my project.
-As a logged in or logged out user, I want to be able to view a specific Project and its associated memebers.
+As a logged in or logged out user, I want to be able to view a specific Project and its associated members.
 
 When I'm on the /project/:id page:
 as a logged in user I can view the content of the Project, as well as the associated members.
@@ -55,7 +55,7 @@ So that I can fix any errors I make in my Project.
 As a logged in user, I want to be able to delete my Project by clicking a Delete button associated with the Project on my projects dashboard.
 When I'm on the /project/:id, or /users/:id/projects pages:
 I can click "Delete" to permanently delete a Project I have posted.
-So that when I dont want my project anymore, I can easily remove it.
+So that when I don't want my project anymore, I can easily remove it.
 ### [2. Posts]
 ## [Create Posts]
 As a logged in user, I want to be able to create a new Post.
@@ -77,4 +77,4 @@ So that I can fix any errors I make in my posts.
 As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the Post.
 When I'm on the /posts/:id, or /users/:id/posts pages:
 I can click "Delete" to permanently delete a Post I have posted.
-So that when Im done with a post for a project, I can easily remove it
+So that when I'm done with a post for a project, I can easily remove it
