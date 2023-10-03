@@ -63,7 +63,7 @@ When I'm on the /Posts page:
 I should be able to click on the "create post" button.
 I can write and submit a new post to advertise my project.
 So that I can share my posts with the world about my project.
-[Viewing Posts](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#viewing-comments)
+[Viewing Posts]
 As a logged in or logged out user, I want to be able to view a selection of the most recent post.
 When I'm on the /posts page:
 I can view the most recently posted posts.
