@@ -24,7 +24,7 @@ So that I can test the site's features and functionality without needing to stop
 ### [Log Out]
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
+I can log out of my account and be redirected to a page displaying recent posts.
 So that I can easily log out to keep my information secure.
 ### [1. Projects]
 ## [Create Project]
